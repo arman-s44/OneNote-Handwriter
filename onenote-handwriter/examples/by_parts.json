@@ -1,0 +1,17 @@
+{
+  "page": "PAGE",
+  "blocks": [
+    {
+      "x": 50, "y": 200, "size": 22, "width": 540,
+      "lines": [
+        "\\int x e^{-x} dx",
+        "u = x \\quad \\quad \\frac{dv}{dx} = e^{-x}",
+        "\\frac{du}{dx} = 1 \\quad \\quad v = -e^{-x}",
+        "\\int x e^{-x} dx = -x e^{-x} - \\int -e^{-x} dx",
+        {"tex": "= -x e^{-x} + \\int e^{-x} dx"},
+        {"tex": "= -x e^{-x} - e^{-x} + c"},
+        {"tex": "= -e^{-x}(x + 1) + c"}
+      ]
+    }
+  ]
+}

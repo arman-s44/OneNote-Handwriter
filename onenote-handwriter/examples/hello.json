@@ -1,0 +1,7 @@
+{"page": "current", "seed": 1, "blocks": [
+  {"x": 60, "y": 120, "size": 17, "width": 480, "lines": [
+    "x^2 + 3x - 4 = 0",
+    "(x + 4)(x - 1) = 0",
+    "x = -4 \\quad \\text{or} \\quad x = 1"
+  ]}
+]}
